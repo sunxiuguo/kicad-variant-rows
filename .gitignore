@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.csv
+*.kicad_sch
+*.kicad_pro
+*.kicad_prl
